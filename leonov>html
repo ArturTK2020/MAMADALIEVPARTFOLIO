@@ -1,0 +1,26 @@
+<html>
+  <head>
+    <title>Обо мне</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <header>
+      <a class="link-header" href="index.html">Главная</a>
+    </header>
+    <main>
+      <h1>Мамадалиев<br> Мухаммад Диёр</h1>
+      <ul>
+        <li>люблю играть в игры телефонный</li>
+        <li>в баню хожу </li>
+        <li>делаю сайты</li>
+      </ul>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR6hdeizlRvrLZn-rts23JVFM_hvTgZl4C1jsRDMhFvg&s=10"/>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lTm3VZGvRmc-Ne5cMFzBdksVQst6gF54YvkosGnu-Q&s=10" width="830px" height="300px"/>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmTmOBXy1pqIvjxEvBJL01UXVLi2wyFAaYVjEnshZ0Qg&s=10"
+    </main>
+    <footer>
+      <a class="social" href="Matiz_Extezze"><img src="https://learn.algoritmika.org/uploads/2021/04/Group%201_0_1618254571.png" width="100px" height="100px"/></a>
+    </footer>
+  </body>
+</html>
+
